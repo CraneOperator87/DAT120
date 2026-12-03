@@ -1,0 +1,10 @@
+;# Brønnhodetrykk – testsekvens
+0;145.2 bar
+1;14.9 MPa
+2;  152,0 bar
+3;kommentar: vedlikehold
+4;15.10MPa
+5;149.8
+6;# sensor B:
+7;151.3 Bar
+8;1.6 mPa
